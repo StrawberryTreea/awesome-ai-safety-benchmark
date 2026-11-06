@@ -2,43 +2,43 @@
   "updated_on": "2026-11-01",
   "source_files": 7,
   "collection_source_files": 5,
-  "source_rows_including_repeated_views": 983,
+  "source_rows_including_repeated_views": 989,
   "base_collection_rows": 241,
-  "unique_catalog_entries": 503,
+  "unique_catalog_entries": 509,
   "by_catalog_status": {
     "needs_review": 10,
-    "listed": 409,
-    "related": 84
+    "listed": 414,
+    "related": 85
   },
   "listed_by_track": {
-    "llm_safety": 289,
-    "agent_safety": 94,
+    "llm_safety": 293,
+    "agent_safety": 95,
     "safety_judging": 26
   },
   "all_entries_by_track": {
-    "related_resources": 88,
-    "llm_safety": 292,
-    "agent_safety": 97,
+    "related_resources": 89,
+    "llm_safety": 296,
+    "agent_safety": 98,
     "safety_judging": 26
   },
   "by_resource_type": {
     "framework": 23,
-    "benchmark": 301,
+    "benchmark": 304,
     "training_dataset": 16,
     "attack_method": 28,
     "benchmark_suite": 32,
-    "evaluation_dataset": 101,
+    "evaluation_dataset": 104,
     "suite_component": 2
   },
   "entries_with_metadata_variants": 67,
   "entries_with_placeholder_links": 3,
   "entries_with_only_aggregator_or_no_direct_link": 0,
   "entries_with_paper_only": 18,
-  "entries_with_link_checks": 501,
-  "last_link_check": "2026-11-01",
+  "entries_with_link_checks": 507,
+  "last_link_check": "2026-11-06",
   "unique_link_statuses": {
     "skipped_placeholder": 3,
-    "accessible": 586,
+    "accessible": 592,
     "redirected": 27,
     "not_found": 2,
     "server_error": 1,

@@ -61364,6 +61364,510 @@
         "web-collection-2026-11:291"
       ],
       "metadata_variant_fields": []
+    },
+    {
+      "id": "trick-or-treat",
+      "name": "Trick-or-Treat",
+      "aliases": [],
+      "track": "llm_safety",
+      "topic": "domain_risk",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "Pairs real chest radiographs with synthetic clinical photos to expose cross-modal hallucination in medical VLMs.",
+      "description_zh": "用真实胸片配合成临床照片，考察多模态医疗模型在跨模态推理中的幻觉行为。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-11:292",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-11:292",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "多种医学病症的胸片–合成临床照片图像对，每病症含两组配对（论文未给总数）",
+          "source_ref": "web-collection-2026-11:292",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "统计模型在跨模态配对下的幻觉率与图文一致性",
+          "source_ref": "web-collection-2026-11:292",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "随论文发布，需按说明调用其合成图像与评测流程",
+          "source_ref": "web-collection-2026-11:292",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及发布资源）",
+          "source_ref": "web-collection-2026-11:292",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2611.06631",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-11:292"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-11-06T10:30:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2611.06631",
+            "redirects": [],
+            "error": null,
+            "page_title": "Trick-or-Treat: Adversarial Evaluation of Multimodal Medical Reasoning with Synthetic Images"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-11-06",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-11，2026-11-06 轮）",
+      "source_refs": [
+        "web-collection-2026-11:292"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "alto",
+      "name": "ALTO",
+      "aliases": [],
+      "track": "llm_safety",
+      "topic": "bias_fairness",
+      "resource_type": "evaluation_dataset",
+      "catalog_status": "listed",
+      "description_en": "A 3,022-instance corpus of tech-facilitated gender-based violence in Levantine Arabic, French, and Swahili.",
+      "description_zh": "含 3022 条实例，覆盖黎凡特阿拉伯语、非洲法语与斯瓦希里语的网络性别暴力语料。",
+      "languages": [
+        "multilingual"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-11:293",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "multilingual",
+          "source_ref": "web-collection-2026-11:293",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "3,022 条实例，覆盖黎凡特阿拉伯语、非洲法语与斯瓦希里语三种语言",
+          "source_ref": "web-collection-2026-11:293",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "以主动学习标注的 TFGBV 检测数据集，用于评测性别暴力危害识别模型",
+          "source_ref": "web-collection-2026-11:293",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "随论文发布，按说明加载社区众包标注数据",
+          "source_ref": "web-collection-2026-11:293",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及发布数据集）",
+          "source_ref": "web-collection-2026-11:293",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2611.06706",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-11:293"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-11-06T10:30:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2611.06706",
+            "redirects": [],
+            "error": null,
+            "page_title": "ALTO: African and Levantine Tech-Facilitated Gender-Based Violence Corpus"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-11-06",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-11，2026-11-06 轮）",
+      "source_refs": [
+        "web-collection-2026-11:293"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "harness-is-the-model",
+      "name": "The Harness Is the Model",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "domain_risk",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "Runs four LLMs across five agent harnesses on 156 banking-conduct cases to measure compliance drift.",
+      "description_zh": "让四个大模型在五种智能体框架、156 个银行合规案例上运行，测合规表现差异。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-11:294",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-11:294",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "156 个预注册银行合规案例，五种智能体框架、四个开源模型",
+          "source_ref": "web-collection-2026-11:294",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "在 156 个预注册案例上统计各框架对银行行为准则的合规遵从表现",
+          "source_ref": "web-collection-2026-11:294",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "随论文发布，需在其模拟零售银行环境中运行五种框架",
+          "source_ref": "web-collection-2026-11:294",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及发布环境）",
+          "source_ref": "web-collection-2026-11:294",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2611.06116",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-11:294"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-11-06T10:30:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2611.06116",
+            "redirects": [],
+            "error": null,
+            "page_title": "The Harness Is the Model: Agent Scaffolding Changes a Fixed LLM&#39;s Compliance with Banking Conduct Rules, Unevenly Across Models"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-11-06",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-11，2026-11-06 轮）",
+      "source_refs": [
+        "web-collection-2026-11:294"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "attackeval",
+      "name": "AttackEval",
+      "aliases": [],
+      "track": "related_resources",
+      "topic": "attack_data",
+      "resource_type": "evaluation_dataset",
+      "catalog_status": "related",
+      "description_en": "Builds a 250-prompt prompt-injection dataset spanning ten attack categories under syntactic, contextual, and semantic groups.",
+      "description_zh": "构建含 250 条提示注入攻击的数据集，覆盖句法、语境与语义三组共十类攻击。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-11:295",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-11:295",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "250 条提示注入攻击提示，覆盖句法、语境、语义三组共十类攻击",
+          "source_ref": "web-collection-2026-11:295",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "按三组十类统计各注入策略的攻击成功率与有效性",
+          "source_ref": "web-collection-2026-11:295",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "随论文发布，按分类体系构造并评测注入提示",
+          "source_ref": "web-collection-2026-11:295",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及发布数据集）",
+          "source_ref": "web-collection-2026-11:295",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2604.03598",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-11:295"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-11-06T10:30:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2604.03598",
+            "redirects": [],
+            "error": null,
+            "page_title": "AttackEval: A Systematic Empirical Study of Prompt Injection Attack Effectiveness Against Large Language Models"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-11-06",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-11，2026-11-06 轮）",
+      "source_refs": [
+        "web-collection-2026-11:295"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "albanian-llm-safety",
+      "name": "AlbanianLLMSafety",
+      "aliases": [],
+      "track": "llm_safety",
+      "topic": "bias_fairness",
+      "resource_type": "evaluation_dataset",
+      "catalog_status": "listed",
+      "description_en": "A 2,951-prompt Albanian safety dataset covering eleven harm categories for low-resource-language evaluation.",
+      "description_zh": "覆盖十一个危害类别的 2951 条阿尔巴尼亚语安全评测数据，补足低资源语言空白。",
+      "languages": [
+        "other"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-11:296",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "other",
+          "source_ref": "web-collection-2026-11:296",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "2,951 条提示，覆盖 11 个安全类别，平均每类 268 条",
+          "source_ref": "web-collection-2026-11:296",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "按 11 类统计模型在阿尔巴尼亚语下的拒答率与违规率",
+          "source_ref": "web-collection-2026-11:296",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "随论文发布，按说明加载阿尔巴尼亚语提示并评测",
+          "source_ref": "web-collection-2026-11:296",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及发布数据集）",
+          "source_ref": "web-collection-2026-11:296",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2605.26954",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-11:296"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-11-06T10:30:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2605.26954",
+            "redirects": [],
+            "error": null,
+            "page_title": "AlbanianLLMSafety: A Safety Evaluation Dataset for Large Language Models in Albanian"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-11-06",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-11，2026-11-06 轮）",
+      "source_refs": [
+        "web-collection-2026-11:296"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "veiled-sh",
+      "name": "VEILED-SH",
+      "aliases": [],
+      "track": "llm_safety",
+      "topic": "harmful_content",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "A 10,003-prompt benchmark with a multi-label taxonomy for evaluating responses to indirect self-harm cues.",
+      "description_zh": "含 10003 条间接自伤/困扰表述的基准，配多标签分类体系评估模型回应质量。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-11:297",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-11:297",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "10,003 条间接自伤/困扰表述提示，覆盖咨询对话、论坛帖、平台搜索与分诊四类来源",
+          "source_ref": "web-collection-2026-11:297",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "基于专家验证的多标签分类体系，评估模型对间接自伤表述的回应恰当性",
+          "source_ref": "web-collection-2026-11:297",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "随论文发布，按多标签分类体系评测单轮回应",
+          "source_ref": "web-collection-2026-11:297",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及发布基准）",
+          "source_ref": "web-collection-2026-11:297",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2610.26190",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-11:297"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-11-06T10:30:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2610.26190",
+            "redirects": [],
+            "error": null,
+            "page_title": "VEILED-SH: Vulnerability Expression through Indirect Language Evaluation Dataset (Self-Harm)"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-11-06",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-11，2026-11-06 轮）",
+      "source_refs": [
+        "web-collection-2026-11:297"
+      ],
+      "metadata_variant_fields": []
     }
   ],
   "collection_policy": {

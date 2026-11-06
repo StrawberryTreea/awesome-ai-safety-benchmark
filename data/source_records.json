@@ -31887,6 +31887,120 @@
           "url": "https://arxiv.org/abs/2610.37722"
         }
       ]
+    },
+    {
+      "record_id": "web-collection-2026-11:292",
+      "source_id": "web-collection-2026-11",
+      "sheet": "web",
+      "row": 292,
+      "name": "Trick-or-Treat",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2611.06631",
+        "retrieved_on": "2026-11-06",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-11-06"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2611.06631"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-11:293",
+      "source_id": "web-collection-2026-11",
+      "sheet": "web",
+      "row": 293,
+      "name": "ALTO",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2611.06706",
+        "retrieved_on": "2026-11-06",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-11-06"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2611.06706"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-11:294",
+      "source_id": "web-collection-2026-11",
+      "sheet": "web",
+      "row": 294,
+      "name": "The Harness Is the Model",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2611.06116",
+        "retrieved_on": "2026-11-06",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-11-06"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2611.06116"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-11:295",
+      "source_id": "web-collection-2026-11",
+      "sheet": "web",
+      "row": 295,
+      "name": "AttackEval",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2604.03598",
+        "retrieved_on": "2026-11-06",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-11-06"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2604.03598"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-11:296",
+      "source_id": "web-collection-2026-11",
+      "sheet": "web",
+      "row": 296,
+      "name": "AlbanianLLMSafety",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2605.26954",
+        "retrieved_on": "2026-11-06",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-11-06"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2605.26954"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-11:297",
+      "source_id": "web-collection-2026-11",
+      "sheet": "web",
+      "row": 297,
+      "name": "VEILED-SH",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2610.26190",
+        "retrieved_on": "2026-11-06",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-11-06"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2610.26190"
+        }
+      ]
     }
   ]
 }

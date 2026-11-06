@@ -1,13 +1,13 @@
 {
-  "checked_on": "2026-11-01",
+  "checked_on": "2026-11-06",
   "scope": "page_reachability_only",
   "dataset_files_downloaded": false,
   "paper_files_downloaded": false,
-  "total_unique_urls": 620,
-  "completed_urls": 620,
+  "total_unique_urls": 626,
+  "completed_urls": 626,
   "by_status": {
     "server_error": 1,
-    "accessible": 586,
+    "accessible": 592,
     "redirected": 27,
     "skipped_placeholder": 3,
     "restricted": 1,
@@ -11099,6 +11099,66 @@
       "redirects": [],
       "error": null,
       "page_title": "FVH-Bench: Evaluating Image Generator Safety Beyond Overtly Harmful Imagery"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.06631",
+      "status": "accessible",
+      "checked_at": "2026-11-06T10:30:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2611.06631",
+      "redirects": [],
+      "error": null,
+      "page_title": "Trick-or-Treat: Adversarial Evaluation of Multimodal Medical Reasoning with Synthetic Images"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.06706",
+      "status": "accessible",
+      "checked_at": "2026-11-06T10:30:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2611.06706",
+      "redirects": [],
+      "error": null,
+      "page_title": "ALTO: African and Levantine Tech-Facilitated Gender-Based Violence Corpus"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.06116",
+      "status": "accessible",
+      "checked_at": "2026-11-06T10:30:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2611.06116",
+      "redirects": [],
+      "error": null,
+      "page_title": "The Harness Is the Model: Agent Scaffolding Changes a Fixed LLM&#39;s Compliance with Banking Conduct Rules, Unevenly Across Models"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.03598",
+      "status": "accessible",
+      "checked_at": "2026-11-06T10:30:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2604.03598",
+      "redirects": [],
+      "error": null,
+      "page_title": "AttackEval: A Systematic Empirical Study of Prompt Injection Attack Effectiveness Against Large Language Models"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.26954",
+      "status": "accessible",
+      "checked_at": "2026-11-06T10:30:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2605.26954",
+      "redirects": [],
+      "error": null,
+      "page_title": "AlbanianLLMSafety: A Safety Evaluation Dataset for Large Language Models in Albanian"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.26190",
+      "status": "accessible",
+      "checked_at": "2026-11-06T10:30:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2610.26190",
+      "redirects": [],
+      "error": null,
+      "page_title": "VEILED-SH: Vulnerability Expression through Indirect Language Evaluation Dataset (Self-Harm)"
     }
   ]
 }

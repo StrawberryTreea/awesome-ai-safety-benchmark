@@ -12,24 +12,24 @@
 | agent-rescreen | Agent安全评测Benchmark_重筛版.xlsx | 150 |
 | agent-collection | Agent安全评测数据集收集表.xlsx | 75 |
 | link-repair-2026-10-14 | Verified replacement links collected 2026-10-14 | 13 |
-| web-collection-2026-11 | Web-collected AI safety benchmarks 2026-11 | 291 |
+| web-collection-2026-11 | Web-collected AI safety benchmarks 2026-11 | 297 |
 
 - 两份原始收集表共有 241 条记录；LLM 表 166 条、Agent 表 75 条。
-- 来源共含 19 个工作表，提取 983 条带名称记录，包含筛查、摘要子表等重复视图。
-- 精确名称规范化及显式别名合并后得到 503 个目录条目。未使用模糊名称自动合并。
+- 来源共含 19 个工作表，提取 989 条带名称记录，包含筛查、摘要子表等重复视图。
+- 精确名称规范化及显式别名合并后得到 509 个目录条目。未使用模糊名称自动合并。
 
 ## 整理结果
 
 | 收录状态 | 条目数 |
 | --- | ---: |
-| 安全收录 | 409 |
-| 相关资源 | 84 |
+| 安全收录 | 414 |
+| 相关资源 | 85 |
 | 待核验 | 10 |
 
 安全收录按评测对象划分：
 
-- LLM 安全：289 项。
-- Agent 安全：94 项。
+- LLM 安全：293 项。
+- Agent 安全：95 项。
 - 安全审查与护栏：26 项。
 
 ## 关键处理
