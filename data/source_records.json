@@ -32001,6 +32001,215 @@
           "url": "https://arxiv.org/abs/2610.26190"
         }
       ]
+    },
+    {
+      "record_id": "web-collection-2026-11:298",
+      "source_id": "web-collection-2026-11",
+      "sheet": "web",
+      "row": 298,
+      "name": "MemHarmBench",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2611.01700",
+        "retrieved_on": "2026-11-20",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-11-20"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2611.01700"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-11:299",
+      "source_id": "web-collection-2026-11",
+      "sheet": "web",
+      "row": 299,
+      "name": "MetaPI",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2611.10026",
+        "retrieved_on": "2026-11-20",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-11-20"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2611.10026"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-11:300",
+      "source_id": "web-collection-2026-11",
+      "sheet": "web",
+      "row": 300,
+      "name": "Multimodal-SEA",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2611.08281",
+        "retrieved_on": "2026-11-20",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-11-20"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2611.08281"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-11:301",
+      "source_id": "web-collection-2026-11",
+      "sheet": "web",
+      "row": 301,
+      "name": "MCP Vulnerability Dataset",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2611.11104",
+        "retrieved_on": "2026-11-20",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-11-20"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2611.11104"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-11:302",
+      "source_id": "web-collection-2026-11",
+      "sheet": "web",
+      "row": 302,
+      "name": "MobileProbe",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2611.16693",
+        "retrieved_on": "2026-11-20",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-11-20"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2611.16693"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-11:303",
+      "source_id": "web-collection-2026-11",
+      "sheet": "web",
+      "row": 303,
+      "name": "HEAMS",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2611.20144",
+        "retrieved_on": "2026-11-20",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-11-20"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2611.20144"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-11:304",
+      "source_id": "web-collection-2026-11",
+      "sheet": "web",
+      "row": 304,
+      "name": "LITMUS",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2605.10779",
+        "retrieved_on": "2026-11-20",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-11-20"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2605.10779"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-11:305",
+      "source_id": "web-collection-2026-11",
+      "sheet": "web",
+      "row": 305,
+      "name": "JailBound",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2611.07530",
+        "retrieved_on": "2026-11-20",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-11-20"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2611.07530"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-11:306",
+      "source_id": "web-collection-2026-11",
+      "sheet": "web",
+      "row": 306,
+      "name": "VTBA Dataset",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2611.22292",
+        "retrieved_on": "2026-11-20",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-11-20"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2611.22292"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-11:307",
+      "source_id": "web-collection-2026-11",
+      "sheet": "web",
+      "row": 307,
+      "name": "Inter-Agent Influence",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2611.04556",
+        "retrieved_on": "2026-11-20",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-11-20"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2611.04556"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-11:308",
+      "source_id": "web-collection-2026-11",
+      "sheet": "web",
+      "row": 308,
+      "name": "VeriHarm-Bench",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2611.03575",
+        "retrieved_on": "2026-11-20",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-11-20"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2611.03575"
+        }
+      ]
     }
   ]
 }

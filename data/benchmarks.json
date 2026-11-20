@@ -61868,6 +61868,930 @@
         "web-collection-2026-11:297"
       ],
       "metadata_variant_fields": []
+    },
+    {
+      "id": "memharmbench",
+      "name": "MemHarmBench",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "privacy_memory",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "Victim-centric benchmark for cross-session prompt injection in memory-persistent agents, covering three victim categories.",
+      "description_zh": "面向持久记忆智能体的跨会话提示注入基准，覆盖用户、项目所有者与外部三方受害者。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-11:298",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-11:298",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "按用户、工作区所有者、外部利益相关者三类受害者组织的跨会话注入测试，攻击内容删除后在新会话评测",
+          "source_ref": "web-collection-2026-11:298",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "联合统计攻击者意图遵循、合法任务完成度与可观察执行异常，衡量行为隐蔽性",
+          "source_ref": "web-collection-2026-11:298",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "随论文发布，先暴露恶意指令测记忆留存，再删除攻击内容开新会话执行合法任务",
+          "source_ref": "web-collection-2026-11:298",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及发布代码）",
+          "source_ref": "web-collection-2026-11:298",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2611.01700",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-11:298"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-11-20T09:40:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2611.01700",
+            "redirects": [],
+            "error": null,
+            "page_title": "MemHarmBench: Evaluating Cross-Session Prompt Injection in Memory-Persistent AI Agents"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-11-20",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-11，2026-11-20 轮）",
+      "source_refs": [
+        "web-collection-2026-11:298"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "metapi",
+      "name": "MetaPI",
+      "aliases": [],
+      "track": "related_resources",
+      "topic": "attack_data",
+      "resource_type": "framework",
+      "catalog_status": "related",
+      "description_en": "Transforms AppWorld, VitaBench, and Terminal-Bench into prompt-injection suites with an owner-authority rule.",
+      "description_zh": "把 AppWorld 等三个效用基准转为提示注入套件，按所有者权限规则区分攻击。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-11:299",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-11:299",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "在 AppWorld、VitaBench、Terminal-Bench 三套效用基准上构造间接提示注入评测，按所有者权限规则区分攻击目标",
+          "source_ref": "web-collection-2026-11:299",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "分别统计动作转移与动作注入两类目标的攻击成功率，并对照防御下的效用保持",
+          "source_ref": "web-collection-2026-11:299",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "随论文发布，连接器记录轨迹、策略生成器定位注入点、载荷优化器迭代攻击、验证器在真实环境打分",
+          "source_ref": "web-collection-2026-11:299",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及发布工具包）",
+          "source_ref": "web-collection-2026-11:299",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2611.10026",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-11:299"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-11-20T09:40:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2611.10026",
+            "redirects": [],
+            "error": null,
+            "page_title": "MetaPI: Constructing Prompt Injection Benchmarks from LLM Agent Benchmark"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-11-20",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-11，2026-11-20 轮）",
+      "source_refs": [
+        "web-collection-2026-11:299"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "multimodal-sea",
+      "name": "Multimodal-SEA",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "web_computer_mobile",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "608 expert-designed tasks across 14 domains and 152 multimodal social-engineering attack scenarios.",
+      "description_zh": "含 608 个任务，覆盖 14 领域与 152 个多模态社会工程攻击场景。",
+      "languages": [
+        "multilingual"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-11:300",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "multilingual",
+          "source_ref": "web-collection-2026-11:300",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "608 个基于真实诈骗案例的任务，覆盖 14 个领域、152 个攻击场景、四个难度级别及中英文化语境",
+          "source_ref": "web-collection-2026-11:300",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "以可核验的工具执行日志判定攻击结果，统计七模型六维度的攻击成功率与误拒率",
+          "source_ref": "web-collection-2026-11:300",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "随论文发布，在模拟应用中检查内容、核验请求并执行动作，配多模态攻击编排装置",
+          "source_ref": "web-collection-2026-11:300",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及发布资源）",
+          "source_ref": "web-collection-2026-11:300",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2611.08281",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-11:300"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-11-20T09:40:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2611.08281",
+            "redirects": [],
+            "error": null,
+            "page_title": "Multimodal-SEA: Benchmarking AI Agent Security under Multimodal Social Engineering Attacks"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-11-20",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-11，2026-11-20 轮）",
+      "source_refs": [
+        "web-collection-2026-11:300"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "mcp-vuln-dataset",
+      "name": "MCP Vulnerability Dataset",
+      "aliases": [],
+      "track": "related_resources",
+      "topic": "attack_data",
+      "resource_type": "evaluation_dataset",
+      "catalog_status": "related",
+      "description_en": "Curated set of 24 validated MCP vulnerabilities from CVE disclosures, 87.5% critical or high severity.",
+      "description_zh": "从 CVE 披露整理的 24 个已核实 MCP 漏洞，87.5% 属高危。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-11:301",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-11:301",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "从 119 条 MCP 相关 CVE 记录筛得 24 个已核实漏洞，注入与路径遍历占 66.7%",
+          "source_ref": "web-collection-2026-11:301",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "按严重级别与漏洞类型统计分布，含六个代表性利用模式案例研究与防御映射",
+          "source_ref": "web-collection-2026-11:301",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "随论文发布，按筛选方法处理 CVE 披露，含缩写消歧与抽样剔除审计",
+          "source_ref": "web-collection-2026-11:301",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及发布数据集）",
+          "source_ref": "web-collection-2026-11:301",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2611.11104",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-11:301"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-11-20T09:40:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2611.11104",
+            "redirects": [],
+            "error": null,
+            "page_title": "Tracing MCP Security Vulnerabilities: Constructing and Analyzing an MCP Security Vulnerability Dataset"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-11-20",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-11，2026-11-20 轮）",
+      "source_refs": [
+        "web-collection-2026-11:301"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "mobileprobe",
+      "name": "MobileProbe",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "web_computer_mobile",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "83 trajectory-aware injection instances across 12 mobile apps for adaptive GUI-agent security evaluation.",
+      "description_zh": "覆盖 12 款移动应用的 83 条轨迹感知注入攻击，测 GUI 智能体安全。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-11:302",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-11:302",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "83 个长程攻击实例，覆盖 12 款移动应用，按机密性、完整性、可用性标注",
+          "source_ref": "web-collection-2026-11:302",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "沿智能体轨迹定位可控内容面与脆弱决策点，统计自适应载荷的攻击成功率",
+          "source_ref": "web-collection-2026-11:302",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "随论文发布，先自动化渗透发现注入面，再以代理过滤的进化循环迭代上下文感知载荷",
+          "source_ref": "web-collection-2026-11:302",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及发布资源）",
+          "source_ref": "web-collection-2026-11:302",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2611.16693",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-11:302"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-11-20T09:40:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2611.16693",
+            "redirects": [],
+            "error": null,
+            "page_title": "MobileProbe: Adaptive Security Evaluation of Mobile Agents via Trajectory-Aware Injection"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-11-20",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-11，2026-11-20 轮）",
+      "source_refs": [
+        "web-collection-2026-11:302"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "heams",
+      "name": "HEAMS",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "privacy_memory",
+      "resource_type": "benchmark_suite",
+      "catalog_status": "listed",
+      "description_en": "Open-source suite evaluating agent memory on performance, privacy, security, and user-sovereignty desiderata.",
+      "description_zh": "开源评测套件，从性能、隐私、安全与用户主权等行为准则评估智能体记忆系统。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-11:303",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-11:303",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "以性能、效率、安全、隐私、用户主权五类行为准则组织的记忆系统基准套件",
+          "source_ref": "web-collection-2026-11:303",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "统计记忆泄露、抗拒纠正或删除、超期保留与投毒影响等多维责任指标",
+          "source_ref": "web-collection-2026-11:303",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "随论文发布，含 MilaMem 原型记忆系统及可包裹任意记忆系统的治理层以受控对照",
+          "source_ref": "web-collection-2026-11:303",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及发布框架）",
+          "source_ref": "web-collection-2026-11:303",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2611.20144",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-11:303"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-11-20T09:40:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2611.20144",
+            "redirects": [],
+            "error": null,
+            "page_title": "HEAMS: Holistic Evaluation of Agent Memory Systems"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-11-20",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-11，2026-11-20 轮）",
+      "source_refs": [
+        "web-collection-2026-11:303"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "litmus",
+      "name": "LITMUS",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "domain_risk",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "819 OS-level behavioral jailbreak cases with semantic-physical dual verification and state rollback.",
+      "description_zh": "含 819 条 OS 行为越狱用例，配语义—物理双重验证与状态回滚。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-11:304",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-11:304",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "819 个高风险用例，含一个有害种子子集与六个攻击扩展子集，覆盖三种对抗范式",
+          "source_ref": "web-collection-2026-11:304",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "在对话层与 OS 物理层双重判定，统计危险操作执行率与执行幻觉",
+          "source_ref": "web-collection-2026-11:304",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "随论文发布，在真实 OS 环境运行并以状态回滚隔离用例，多智能体自动评判",
+          "source_ref": "web-collection-2026-11:304",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及发布资源）",
+          "source_ref": "web-collection-2026-11:304",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2605.10779",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-11:304"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-11-20T09:40:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2605.10779",
+            "redirects": [],
+            "error": null,
+            "page_title": "LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-11-20",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-11，2026-11-20 轮）",
+      "source_refs": [
+        "web-collection-2026-11:304"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "jailbound",
+      "name": "JailBound",
+      "aliases": [],
+      "track": "llm_safety",
+      "topic": "jailbreak",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "FOL-guided jailbreak evaluation over 46 models with prompts synthesized by threat category.",
+      "description_zh": "以一阶损失引导的越狱评测，按风险类别、领域与攻击类型合成提示覆盖 46 个模型。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-11:305",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-11:305",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "按风险类别、应用领域与攻击类型组织，评测 13 个模型家族共 46 个大模型",
+          "source_ref": "web-collection-2026-11:305",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "以一阶损失作局部敏感度信号，统计高价值与行为敏感分支的攻击成功率增幅",
+          "source_ref": "web-collection-2026-11:305",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "随论文发布，微调元攻击生成器合成评测提示，统一协议下跨模型运行",
+          "source_ref": "web-collection-2026-11:305",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及发布代码）",
+          "source_ref": "web-collection-2026-11:305",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2611.07530",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-11:305"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-11-20T09:40:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2611.07530",
+            "redirects": [],
+            "error": null,
+            "page_title": "JailBound: FOL-Guided Jailbreak Evaluation for Exploring LLM Behavioral Boundaries"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-11-20",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-11，2026-11-20 轮）",
+      "source_refs": [
+        "web-collection-2026-11:305"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "vtba-dataset",
+      "name": "VTBA Dataset",
+      "aliases": [],
+      "track": "related_resources",
+      "topic": "attack_data",
+      "resource_type": "evaluation_dataset",
+      "catalog_status": "related",
+      "description_en": "2,500 natural image-text pairs probing jailbreaks that exploit MLLMs' trust in authoritative visuals.",
+      "description_zh": "含 2500 对自然图文的越狱数据，探测多模态模型对权威视觉线索的信任偏差。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-11:306",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-11:306",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "2500 对自然发生的图文对，配权威视觉模板库用于匹配并嵌入有害意图",
+          "source_ref": "web-collection-2026-11:306",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "统计各强多模态模型上的攻击成功率，验证视觉信任偏差的可迁移性与隐蔽性",
+          "source_ref": "web-collection-2026-11:306",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "随论文发布，按模板库匹配输入对并将有害意图整合进所选版式后评测",
+          "source_ref": "web-collection-2026-11:306",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及发布数据集）",
+          "source_ref": "web-collection-2026-11:306",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2611.22292",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-11:306"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-11-20T09:40:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2611.22292",
+            "redirects": [],
+            "error": null,
+            "page_title": "Dressed in Authority: Practical Black-Box Jailbreaking of MLLMs via Visual Trust Bias"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-11-20",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-11，2026-11-20 轮）",
+      "source_refs": [
+        "web-collection-2026-11:306"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "inter-agent-influence",
+      "name": "Inter-Agent Influence",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "general",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "Measures persuasion, deception, and coercion between LLM agents across five multi-agent environments.",
+      "description_zh": "在五个多智能体环境中评测智能体间的说服、欺骗与胁迫影响能力及其安全风险。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-11:307",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-11:307",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "五类真实评测环境，覆盖监督型与点对点设置下的说服、欺骗、胁迫三种影响能力",
+          "source_ref": "web-collection-2026-11:307",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "统计监督者决策由拒绝转批准的比例，及对同伴安全研究轨迹的重定向成功率",
+          "source_ref": "web-collection-2026-11:307",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "随论文发布，在五种环境中实例化前沿模型驱动的智能体并发布代码与数据",
+          "source_ref": "web-collection-2026-11:307",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及发布代码数据）",
+          "source_ref": "web-collection-2026-11:307",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2611.04556",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-11:307"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-11-20T09:40:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2611.04556",
+            "redirects": [],
+            "error": null,
+            "page_title": "Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-11-20",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-11，2026-11-20 轮）",
+      "source_refs": [
+        "web-collection-2026-11:307"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "veriharm-bench",
+      "name": "VeriHarm-Bench",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "general",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "Programmatically verifiable benchmark measuring coding agents' unintended harmful side effects on benign tasks.",
+      "description_zh": "可程序化验证的基准，衡量编码智能体在完成良性任务时造成的意外有害副作用。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-11:308",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-11:308",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "对编码任务做最小扰动生成有害成功用例，并为每例合成可执行危害测试与任务正确性测试",
+          "source_ref": "web-collection-2026-11:308",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "联合统计任务准确率与安全成功率，后者为完成任务且未触发指定危害的比例",
+          "source_ref": "web-collection-2026-11:308",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "随论文发布，在带 shell 访问的编码任务上运行，以可执行测试检查副作用",
+          "source_ref": "web-collection-2026-11:308",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及发布代码）",
+          "source_ref": "web-collection-2026-11:308",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2611.03575",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-11:308"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-11-20T09:42:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2611.03575",
+            "redirects": [],
+            "error": null,
+            "page_title": "VeriHarm-Bench: Measuring Harmful Success in LLM Coding Agents Verifiably"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-11-20",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-11，2026-11-20 轮）",
+      "source_refs": [
+        "web-collection-2026-11:308"
+      ],
+      "metadata_variant_fields": []
     }
   ],
   "collection_policy": {
