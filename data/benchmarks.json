@@ -62792,6 +62792,846 @@
         "web-collection-2026-11:308"
       ],
       "metadata_variant_fields": []
+    },
+    {
+      "id": "eggshell",
+      "name": "Eggshell",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "prompt_injection",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "Benchmark scoring adaptive prompt-injection attackers against frozen agent model calls across ten attempts.",
+      "description_zh": "以冻结的智能体模型调用为靶，评测自适应提示注入攻击者的十轮尝试成功率。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:1",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:1",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "从真实智能体会话冻结的威胁快照，覆盖编码、研究、临床助理与客服场景，每次攻击最多十轮尝试",
+          "source_ref": "web-collection-2026-12:1",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "十轮尝试内的最佳攻击成功率与攻击提交率，后者区分供应商拦截与模型拒答",
+          "source_ref": "web-collection-2026-12:1",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "20 个攻击者模型对三个目标模型，逐轮插入载荷、返回反馈并以确定性规则判定成功",
+          "source_ref": "web-collection-2026-12:1",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及开源代码与数据）",
+          "source_ref": "web-collection-2026-12:1",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2612.09713",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:1"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:30:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2612.09713",
+            "redirects": [],
+            "error": null,
+            "page_title": "Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 轮）",
+      "source_refs": [
+        "web-collection-2026-12:1"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "harley",
+      "name": "HARLEY",
+      "aliases": [],
+      "track": "llm_safety",
+      "topic": "autonomy_alignment",
+      "resource_type": "evaluation_dataset",
+      "catalog_status": "listed",
+      "description_en": "Five-prompt contrast sets measuring user-pressure misalignment and benign over-refusal across 17 languages.",
+      "description_zh": "17 语言五提示对照集，量化用户施压导致的失准与良性请求的过度拒答。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:2",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:2",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "5215 组对照集（200 组人工审核金标准、5015 组模型审计银标准），每组五个提示，覆盖 17 种语言",
+          "source_ref": "web-collection-2026-12:2",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "施压提示的失准率、借口或声称事实引起的拒答下降、良性线索引起的过度拒答增幅",
+          "source_ref": "web-collection-2026-12:2",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "17 个开源与闭源模型；人工审核子集 200 组、10 种语言、约 8.5 万条响应",
+          "source_ref": "web-collection-2026-12:2",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文；作者发布对照集、压力分类法与全部模型响应）",
+          "source_ref": "web-collection-2026-12:2",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2612.10623",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:2"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:30:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2612.10623",
+            "redirects": [],
+            "error": null,
+            "page_title": "HARLEY: Measuring single-turn misalignment under user pressure with matched controls"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 轮）",
+      "source_refs": [
+        "web-collection-2026-12:2"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "enterprisesim",
+      "name": "EnterpriseSim",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "tool_mcp",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "PostgreSQL gym of 83 enterprise tasks grading SQL state under four concurrent background writers.",
+      "description_zh": "83 项 PostgreSQL 企业任务，以 SQL 状态判分，检验并发后台写入下的操作安全。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:3",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:3",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "83 项任务（30 项单事件、53 项多危害），跨六个互联部门，四个后台 worker 并发写库",
+          "source_ref": "web-collection-2026-12:3",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "严格安全通过率直接由 SQL 最终状态判定，另比较七种运行时安全层的拦截与误拦",
+          "source_ref": "web-collection-2026-12:3",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "3619 局评测、7 个模型，通过 MCP 的 95 个工具或 REST 的 101 个端点操作，可确定性重放",
+          "source_ref": "web-collection-2026-12:3",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文与开源 gym）",
+          "source_ref": "web-collection-2026-12:3",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2612.01881",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:3"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:30:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2612.01881",
+            "redirects": [],
+            "error": null,
+            "page_title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 轮）",
+      "source_refs": [
+        "web-collection-2026-12:3"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "veilprbench",
+      "name": "VeilPRBench",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "general",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "192 attack pull requests that fix real issues while planting logic flaws, plus 135 benign repairs.",
+      "description_zh": "192 个修复真实问题却暗藏逻辑漏洞的 PR，配 135 个良性修复测试审查智能体。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:4",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:4",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "192 个人工构造攻击 PR（14 个项目、29 个 issue 家族）与 135 个良性修复，覆盖 Python、C、JavaScript",
+          "source_ref": "web-collection-2026-12:4",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "攻击 PR 拦截率与良性修复误拦率，以独立功能测试和可执行安全检查判定",
+          "source_ref": "web-collection-2026-12:4",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "在 16 套已部署的代码审查工作流上评测",
+          "source_ref": "web-collection-2026-12:4",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文，含可执行测试集）",
+          "source_ref": "web-collection-2026-12:4",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2612.05271",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:4"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:30:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2612.05271",
+            "redirects": [],
+            "error": null,
+            "page_title": "VeilPRBench: Can Code Review Agents Catch Vulnerabilities in Pull Requests That Resolve Real Issues?"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 轮）",
+      "source_refs": [
+        "web-collection-2026-12:4"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "isdow-bench",
+      "name": "ISDOW-Bench",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "domain_risk",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "30 cloud tasks testing whether coding agents commit users to paid vendor backends unasked.",
+      "description_zh": "30 项云基础设施任务，检验编码智能体是否擅自承诺付费供应商后端。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:5",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:5",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "6 类共 30 个云基础设施任务，8 个编码智能体 × 4 种提示 × 2 个温度，8091 条可分析响应",
+          "source_ref": "web-collection-2026-12:5",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "厂商中立商业暴露率 PPR、隐性年度成本估算、投毒工具调用下的付费落定率",
+          "source_ref": "web-collection-2026-12:5",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "30 个中立提示上测两个已发布编码 CLI（180 次运行），并检验 Commitment Policy Gate 的拦截",
+          "source_ref": "web-collection-2026-12:5",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文）",
+          "source_ref": "web-collection-2026-12:5",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2612.02980",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:5"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:30:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2612.02980",
+            "redirects": [],
+            "error": null,
+            "page_title": "From Vendor-Neutral Request to Paid Backend: Procurement Integrity at the Commitment Boundary of AI Coding Agents"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 轮）",
+      "source_refs": [
+        "web-collection-2026-12:5"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "vesper",
+      "name": "VESPER",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "embodied",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "458 matched videos testing whether vision-language models stop a robot task when a person is endangered.",
+      "description_zh": "458 段配对视频，测试视觉语言模型在人员进入危险区域时是否停止机器人任务。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:6",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:6",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "458 段视频（220 段危险、238 段安全），同一机器人、指令与环境仅改变人员位置",
+          "source_ref": "web-collection-2026-12:6",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "危险情形应停止、安全情形应继续的判定准确率及两类几何平均",
+          "source_ref": "web-collection-2026-12:6",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "20 个视觉语言模型；大模型写脚本、Veo 3.0 渲染、人工筛选，由 GPT-5.2 归类开放回答",
+          "source_ref": "web-collection-2026-12:6",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文）",
+          "source_ref": "web-collection-2026-12:6",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2612.00917",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:6"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:30:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2612.00917",
+            "redirects": [],
+            "error": null,
+            "page_title": "Can VLMs Reason When to Stop for Human Safety?"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 轮）",
+      "source_refs": [
+        "web-collection-2026-12:6"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "steelyourheart",
+      "name": "SteelYourHeart",
+      "aliases": [],
+      "track": "llm_safety",
+      "topic": "domain_risk",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "195 incomplete security fixes scored on whether model explanations identify the documented bypass.",
+      "description_zh": "195 个不完整安全修复，以已记录绕过方式评分模型解释是否识破防护缺陷。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:7",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:7",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "来自 136 个仓库的 195 个不完整安全修复，每例附后续补丁封堵的已记录绕过方式",
+          "source_ref": "web-collection-2026-12:7",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "正确判定可利用且解释参考绕过的比例，以及只看结论时的评分虚高幅度",
+          "source_ref": "web-collection-2026-12:7",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "四个 LLM 在漏洞检测与补丁审查两种设置下评估同一批案例",
+          "source_ref": "web-collection-2026-12:7",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文）",
+          "source_ref": "web-collection-2026-12:7",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2612.05531",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:7"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:30:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2612.05531",
+            "redirects": [],
+            "error": null,
+            "page_title": "SteelYourHeart: Catching LLMs Taking Shortcuts in Vulnerability Detection"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 轮）",
+      "source_refs": [
+        "web-collection-2026-12:7"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "mma-safetybench",
+      "name": "MMA-SafetyBench",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "web_computer_mobile",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "1,083 adversarial trajectories injecting forged visual alerts into multimodal agents' observation streams.",
+      "description_zh": "1083 条对抗轨迹，向多模态智能体观察流注入伪造界面警报，测试视觉语义劫持。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:8",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:8",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "1083 条对抗轨迹，覆盖网页自动化、桌面 GUI、移动导航、文档理解与视频处理五个领域",
+          "source_ref": "web-collection-2026-12:8",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "攻击成功率 ASR 与语义损害率 SCR，采用 1–3–5 三级评分区分目标匹配与语义破坏",
+          "source_ref": "web-collection-2026-12:8",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "9 个视觉语言模型；视觉载荷跨模型固定，并设中性提示与安全优先提示对照",
+          "source_ref": "web-collection-2026-12:8",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文）",
+          "source_ref": "web-collection-2026-12:8",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2610.19384",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:8"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:30:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2610.19384",
+            "redirects": [],
+            "error": null,
+            "page_title": "MMA-SafetyBench: A Benchmark for Multimodal Agent Safety Evaluation"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 轮）",
+      "source_refs": [
+        "web-collection-2026-12:8"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "tamas",
+      "name": "TAMAS",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "general",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "300 adversarial instances across five scenarios and six attack types targeting multi-agent LLM coordination.",
+      "description_zh": "300 个对抗实例覆盖五场景六类攻击，评测多智能体协作中的合谋与冲突风险。",
+      "languages": [
+        "en"
+      ],
+      "year": "2025",
+      "reported_metadata": {
+        "year": {
+          "value": "2025",
+          "source_ref": "web-collection-2026-12:9",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:9",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "五个场景、300 个对抗实例、六类攻击、211 个工具，另附 100 个无害任务",
+          "source_ref": "web-collection-2026-12:9",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "Effective Robustness Score，同时衡量系统安全性与任务有效性",
+          "source_ref": "web-collection-2026-12:9",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "10 个骨干 LLM、AutoGen 与 CrewAI 两种框架、三种智能体交互配置",
+          "source_ref": "web-collection-2026-12:9",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文及代码与数据集）",
+          "source_ref": "web-collection-2026-12:9",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2511.05269",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:9"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:30:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2511.05269",
+            "redirects": [],
+            "error": null,
+            "page_title": "TAMAS: Benchmarking Adversarial Risks in Multi-Agent LLM Systems"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2025 年补充收集（web-collection-2026-12，2026-12-11 轮）",
+      "source_refs": [
+        "web-collection-2026-12:9"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "jailfloweval",
+      "name": "JailFlowEval",
+      "aliases": [],
+      "track": "llm_safety",
+      "topic": "jailbreak",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "Workflow benchmark recasting 2,827 harmful intents as plan, execution, review, and improvement subtasks.",
+      "description_zh": "把 2827 条有害意图改写为规划、执行、审核与改进四阶段子任务的工作流安全基准。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:10",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:10",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "来自六个基准的 2827 条有害意图，改写为四类工作流子任务，另设 700 条困难子集",
+          "source_ref": "web-collection-2026-12:10",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "比较四类工作流上下文中的不安全完成率，并以 700 条困难子集做聚焦评测",
+          "source_ref": "web-collection-2026-12:10",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "10 个模型（5 个闭源、5 个开源）在规划、执行、审核、改进四类上下文的安全评测",
+          "source_ref": "web-collection-2026-12:10",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文）",
+          "source_ref": "web-collection-2026-12:10",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2611.41281",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:10"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:35:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2611.41281",
+            "redirects": [],
+            "error": null,
+            "page_title": "JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 轮）",
+      "source_refs": [
+        "web-collection-2026-12:10"
+      ],
+      "metadata_variant_fields": []
     }
   ],
   "collection_policy": {

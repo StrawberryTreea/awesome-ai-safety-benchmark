@@ -32210,6 +32210,196 @@
           "url": "https://arxiv.org/abs/2611.03575"
         }
       ]
+    },
+    {
+      "record_id": "web-collection-2026-12:1",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 1,
+      "name": "Eggshell",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2612.09713",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2612.09713"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:2",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 2,
+      "name": "HARLEY",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2612.10623",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2612.10623"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:3",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 3,
+      "name": "EnterpriseSim",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2612.01881",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2612.01881"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:4",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 4,
+      "name": "VeilPRBench",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2612.05271",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2612.05271"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:5",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 5,
+      "name": "ISDOW-Bench",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2612.02980",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2612.02980"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:6",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 6,
+      "name": "VESPER",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2612.00917",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2612.00917"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:7",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 7,
+      "name": "SteelYourHeart",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2612.05531",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2612.05531"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:8",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 8,
+      "name": "MMA-SafetyBench",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2610.19384",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2610.19384"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:9",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 9,
+      "name": "TAMAS",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2511.05269",
+        "retrieved_on": "2026-12-11",
+        "note": "2025 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2511.05269"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:10",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 10,
+      "name": "JailFlowEval",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2611.41281",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2611.41281"
+        }
+      ]
     }
   ]
 }

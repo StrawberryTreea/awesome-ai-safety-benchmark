@@ -1,13 +1,13 @@
 {
-  "checked_on": "2026-11-20",
+  "checked_on": "2026-12-11",
   "scope": "page_reachability_only",
   "dataset_files_downloaded": false,
   "paper_files_downloaded": false,
-  "total_unique_urls": 637,
-  "completed_urls": 637,
+  "total_unique_urls": 647,
+  "completed_urls": 647,
   "by_status": {
     "server_error": 1,
-    "accessible": 603,
+    "accessible": 613,
     "redirected": 27,
     "skipped_placeholder": 3,
     "restricted": 1,
@@ -11269,6 +11269,106 @@
       "redirects": [],
       "error": null,
       "page_title": "VeriHarm-Bench: Measuring Harmful Success in LLM Coding Agents Verifiably"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.09713",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:30:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.09713",
+      "redirects": [],
+      "error": null,
+      "page_title": "Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.10623",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:30:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.10623",
+      "redirects": [],
+      "error": null,
+      "page_title": "HARLEY: Measuring single-turn misalignment under user pressure with matched controls"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.01881",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:30:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.01881",
+      "redirects": [],
+      "error": null,
+      "page_title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.05271",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:30:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.05271",
+      "redirects": [],
+      "error": null,
+      "page_title": "VeilPRBench: Can Code Review Agents Catch Vulnerabilities in Pull Requests That Resolve Real Issues?"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02980",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:30:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.02980",
+      "redirects": [],
+      "error": null,
+      "page_title": "From Vendor-Neutral Request to Paid Backend: Procurement Integrity at the Commitment Boundary of AI Coding Agents"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.00917",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:30:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.00917",
+      "redirects": [],
+      "error": null,
+      "page_title": "Can VLMs Reason When to Stop for Human Safety?"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.05531",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:30:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.05531",
+      "redirects": [],
+      "error": null,
+      "page_title": "SteelYourHeart: Catching LLMs Taking Shortcuts in Vulnerability Detection"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.19384",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:30:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2610.19384",
+      "redirects": [],
+      "error": null,
+      "page_title": "MMA-SafetyBench: A Benchmark for Multimodal Agent Safety Evaluation"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.05269",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:30:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2511.05269",
+      "redirects": [],
+      "error": null,
+      "page_title": "TAMAS: Benchmarking Adversarial Risks in Multi-Agent LLM Systems"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.41281",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:35:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2611.41281",
+      "redirects": [],
+      "error": null,
+      "page_title": "JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows"
     }
   ]
 }
