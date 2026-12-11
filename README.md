@@ -18,7 +18,7 @@ A maintained, bilingual catalog of LLM &amp; agent safety evaluation — benchma
 >
 > **收录范围：** 面向大模型 / 智能体安全的评测基准、数据集与工具——涵盖越狱、提示注入、隐私、护栏、偏见、价值观与 Agent 滥用。训练语料、攻击工具与能力基线仅作为「背景」列在 Related Resources，不算核心安全评测。
 
-<sub>Last updated 2026-11-01 · maintained weekly · <a href="CONTRIBUTING.md">suggest a resource or correction</a></sub>
+<sub>Last updated 2026-12-11 · maintained weekly · <a href="CONTRIBUTING.md">suggest a resource or correction</a></sub>
 
 ## Start here | 从这里开始
 
