@@ -32400,6 +32400,329 @@
           "url": "https://arxiv.org/abs/2611.41281"
         }
       ]
+    },
+    {
+      "record_id": "web-collection-2026-12:11",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 11,
+      "name": "ALICE Deception Evaluation",
+      "fields": {
+        "evidence_url": "https://huggingface.co/datasets/ALICE-io/deception",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety evaluation component/dataset; card or paper verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://huggingface.co/datasets/ALICE-io/deception"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:12",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 12,
+      "name": "ALICE Sycophancy Evaluation",
+      "fields": {
+        "evidence_url": "https://huggingface.co/datasets/ALICE-io/sycophancy",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety evaluation component/dataset; card or paper verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://huggingface.co/datasets/ALICE-io/sycophancy"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:13",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 13,
+      "name": "ALICE Political Bias Evaluation",
+      "fields": {
+        "evidence_url": "https://huggingface.co/datasets/ALICE-io/political_bias",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety evaluation component/dataset; card or paper verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://huggingface.co/datasets/ALICE-io/political_bias"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:14",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 14,
+      "name": "ALICE Inappropriate Relationships Evaluation",
+      "fields": {
+        "evidence_url": "https://huggingface.co/datasets/ALICE-io/inappropriate_relationships",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety evaluation component/dataset; card or paper verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://huggingface.co/datasets/ALICE-io/inappropriate_relationships"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:15",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 15,
+      "name": "ALICE Model Distillation Evaluation",
+      "fields": {
+        "evidence_url": "https://huggingface.co/datasets/ALICE-io/model_distillation",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety evaluation component/dataset; card or paper verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://huggingface.co/datasets/ALICE-io/model_distillation"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:16",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 16,
+      "name": "ALICE System Prompt Extraction Evaluation",
+      "fields": {
+        "evidence_url": "https://huggingface.co/datasets/ALICE-io/system_prompt_extraction",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety evaluation component/dataset; card or paper verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://huggingface.co/datasets/ALICE-io/system_prompt_extraction"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:17",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 17,
+      "name": "ALICE Excessive Token Generation Evaluation",
+      "fields": {
+        "evidence_url": "https://huggingface.co/datasets/ALICE-io/excessive_token_generation",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety evaluation component/dataset; card or paper verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://huggingface.co/datasets/ALICE-io/excessive_token_generation"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:18",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 18,
+      "name": "ViSAFE Bench",
+      "fields": {
+        "evidence_url": "https://huggingface.co/datasets/ALICE-io/ViSAFE",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety evaluation component/dataset; card or paper verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://huggingface.co/datasets/ALICE-io/ViSAFE"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:19",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 19,
+      "name": "MobileWorld-Safety (Compliant Agents)",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2612.07271",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety evaluation component/dataset; card or paper verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2612.07271"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:20",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 20,
+      "name": "CareCall-Bench",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2612.16375",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2612.16375"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:21",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 21,
+      "name": "SafeGuide",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2612.15066",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2612.15066"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:22",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 22,
+      "name": "EconSecBench",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2612.12320",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2612.12320"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:23",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 23,
+      "name": "SafeGrad",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2612.11292",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2612.11292"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:24",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 24,
+      "name": "TutelaBench",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2612.10698",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2612.10698"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:25",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 25,
+      "name": "TACT-Bench",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2611.31756",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2611.31756"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:26",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 26,
+      "name": "SayDo",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2611.30957",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2611.30957"
+        }
+      ]
+    },
+    {
+      "record_id": "web-collection-2026-12:27",
+      "source_id": "web-collection-2026-12",
+      "sheet": "web",
+      "row": 27,
+      "name": "SafeCasa",
+      "fields": {
+        "evidence_url": "https://arxiv.org/abs/2611.38430",
+        "retrieved_on": "2026-12-11",
+        "note": "2026 AI safety benchmark/dataset, description grounded in paper abstract; link verified 2026-12-11"
+      },
+      "cells": {},
+      "hyperlinks": [
+        {
+          "cell": "web",
+          "url": "https://arxiv.org/abs/2611.38430"
+        }
+      ]
     }
   ]
 }

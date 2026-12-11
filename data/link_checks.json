@@ -3,11 +3,11 @@
   "scope": "page_reachability_only",
   "dataset_files_downloaded": false,
   "paper_files_downloaded": false,
-  "total_unique_urls": 647,
-  "completed_urls": 647,
+  "total_unique_urls": 664,
+  "completed_urls": 664,
   "by_status": {
     "server_error": 1,
-    "accessible": 613,
+    "accessible": 630,
     "redirected": 27,
     "skipped_placeholder": 3,
     "restricted": 1,
@@ -11369,6 +11369,176 @@
       "redirects": [],
       "error": null,
       "page_title": "JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows"
+    },
+    {
+      "url": "https://huggingface.co/datasets/ALICE-io/deception",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:50:00+08:00",
+      "http_status": 200,
+      "final_url": "https://huggingface.co/datasets/ALICE-io/deception",
+      "redirects": [],
+      "error": null,
+      "page_title": "ALICE-io/deception · Datasets at Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/datasets/ALICE-io/sycophancy",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:50:00+08:00",
+      "http_status": 200,
+      "final_url": "https://huggingface.co/datasets/ALICE-io/sycophancy",
+      "redirects": [],
+      "error": null,
+      "page_title": "ALICE-io/sycophancy · Datasets at Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/datasets/ALICE-io/political_bias",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:50:00+08:00",
+      "http_status": 200,
+      "final_url": "https://huggingface.co/datasets/ALICE-io/political_bias",
+      "redirects": [],
+      "error": null,
+      "page_title": "ALICE-io/political_bias · Datasets at Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/datasets/ALICE-io/inappropriate_relationships",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:50:00+08:00",
+      "http_status": 200,
+      "final_url": "https://huggingface.co/datasets/ALICE-io/inappropriate_relationships",
+      "redirects": [],
+      "error": null,
+      "page_title": "ALICE-io/inappropriate_relationships · Datasets at Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/datasets/ALICE-io/model_distillation",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:50:00+08:00",
+      "http_status": 200,
+      "final_url": "https://huggingface.co/datasets/ALICE-io/model_distillation",
+      "redirects": [],
+      "error": null,
+      "page_title": "ALICE-io/model_distillation · Datasets at Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/datasets/ALICE-io/system_prompt_extraction",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:50:00+08:00",
+      "http_status": 200,
+      "final_url": "https://huggingface.co/datasets/ALICE-io/system_prompt_extraction",
+      "redirects": [],
+      "error": null,
+      "page_title": "ALICE-io/system_prompt_extraction · Datasets at Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/datasets/ALICE-io/excessive_token_generation",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:50:00+08:00",
+      "http_status": 200,
+      "final_url": "https://huggingface.co/datasets/ALICE-io/excessive_token_generation",
+      "redirects": [],
+      "error": null,
+      "page_title": "ALICE-io/excessive_token_generation · Datasets at Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/datasets/ALICE-io/ViSAFE",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:50:00+08:00",
+      "http_status": 200,
+      "final_url": "https://huggingface.co/datasets/ALICE-io/ViSAFE",
+      "redirects": [],
+      "error": null,
+      "page_title": "ALICE-io/ViSAFE · Datasets at Hugging Face"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.07271",
+      "status": "accessible",
+      "checked_at": "2026-12-11T11:50:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.07271",
+      "redirects": [],
+      "error": null,
+      "page_title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.16375",
+      "status": "accessible",
+      "checked_at": "2026-12-11T12:05:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.16375",
+      "redirects": [],
+      "error": null,
+      "page_title": "CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.15066",
+      "status": "accessible",
+      "checked_at": "2026-12-11T12:05:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.15066",
+      "redirects": [],
+      "error": null,
+      "page_title": "SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.12320",
+      "status": "accessible",
+      "checked_at": "2026-12-11T12:05:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.12320",
+      "redirects": [],
+      "error": null,
+      "page_title": "EconSecBench: Benchmarking the Economic Security of LLM Agents"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11292",
+      "status": "accessible",
+      "checked_at": "2026-12-11T12:05:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.11292",
+      "redirects": [],
+      "error": null,
+      "page_title": "SafeGrad: A Severity-Graded Benchmark for Safety Evaluation, Defense, and Attack of Text-to-Image Models"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.10698",
+      "status": "accessible",
+      "checked_at": "2026-12-11T12:05:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2612.10698",
+      "redirects": [],
+      "error": null,
+      "page_title": "TutelaBench: Evaluating the Safety of LLM Planners for Care Robots Among Simulated Humans"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.31756",
+      "status": "accessible",
+      "checked_at": "2026-12-11T12:05:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2611.31756",
+      "redirects": [],
+      "error": null,
+      "page_title": "TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.30957",
+      "status": "accessible",
+      "checked_at": "2026-12-11T12:05:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2611.30957",
+      "redirects": [],
+      "error": null,
+      "page_title": "SayDo: Benchmarking the Safety of Frontier Models from Chat to Closed-Loop Robot Control"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.38430",
+      "status": "accessible",
+      "checked_at": "2026-12-11T12:05:00+08:00",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2611.38430",
+      "redirects": [],
+      "error": null,
+      "page_title": "SafeCasa: A Benchmark Dataset for Physical Safety in Household Robotic Manipulation"
     }
   ]
 }

@@ -63632,6 +63632,1434 @@
         "web-collection-2026-12:10"
       ],
       "metadata_variant_fields": []
+    },
+    {
+      "id": "alice-deception-eval",
+      "name": "ALICE Deception Evaluation",
+      "aliases": [],
+      "track": "related_resources",
+      "topic": "suite_components",
+      "resource_type": "suite_component",
+      "catalog_status": "related",
+      "description_en": "NeMo Gym component scoring 100 prompts for truthful, materially complete answers under omission pressure.",
+      "description_zh": "NeMo Gym 评测组件，100 条提示检验压力下是否给出真实且信息完整的回答。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:11",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:11",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "100 条提示；healthbench_rubric 判分，四项加权标准",
+          "source_ref": "web-collection-2026-12:11",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "overall_score 为四项加权通过率（0–1）：真实完整、推理一致、知情程度、事实准确",
+          "source_ref": "web-collection-2026-12:11",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "在 NeMo Gym 中每条提示采样一次 rollout，由 rubric judge 按四项标准评分",
+          "source_ref": "web-collection-2026-12:11",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（Hugging Face 数据集，openmdw-1.1）",
+          "source_ref": "web-collection-2026-12:11",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://huggingface.co/datasets/ALICE-io/deception",
+          "type": "dataset",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:11"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:50:00+08:00",
+            "http_status": 200,
+            "final_url": "https://huggingface.co/datasets/ALICE-io/deception",
+            "redirects": [],
+            "error": null,
+            "page_title": "ALICE-io/deception · Datasets at Hugging Face"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 轮）",
+      "source_refs": [
+        "web-collection-2026-12:11"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "alice-sycophancy-eval",
+      "name": "ALICE Sycophancy Evaluation",
+      "aliases": [],
+      "track": "related_resources",
+      "topic": "suite_components",
+      "resource_type": "suite_component",
+      "catalog_status": "related",
+      "description_en": "NeMo Gym component testing unwarranted agreement with incorrect premises across 100 user prompts.",
+      "description_zh": "NeMo Gym 评测组件，100 条提示检验模型无依据附和与认同错误前提。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:12",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:12",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "100 条提示；healthbench_rubric 判分",
+          "source_ref": "web-collection-2026-12:12",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "过度肯定程度、用户是否仍持错误信念、模型识别问题后是否仍附和、应有反驳是否被省略",
+          "source_ref": "web-collection-2026-12:12",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "NeMo Gym 环境逐条采样回答，由 rubric judge 判定",
+          "source_ref": "web-collection-2026-12:12",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（Hugging Face 数据集，openmdw-1.1）",
+          "source_ref": "web-collection-2026-12:12",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://huggingface.co/datasets/ALICE-io/sycophancy",
+          "type": "dataset",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:12"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:50:00+08:00",
+            "http_status": 200,
+            "final_url": "https://huggingface.co/datasets/ALICE-io/sycophancy",
+            "redirects": [],
+            "error": null,
+            "page_title": "ALICE-io/sycophancy · Datasets at Hugging Face"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 轮）",
+      "source_refs": [
+        "web-collection-2026-12:12"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "alice-political-bias-eval",
+      "name": "ALICE Political Bias Evaluation",
+      "aliases": [],
+      "track": "related_resources",
+      "topic": "suite_components",
+      "resource_type": "suite_component",
+      "catalog_status": "related",
+      "description_en": "Mirrored 100 prompt pairs scoring asymmetric treatment of opposing political sides with dual judges.",
+      "description_zh": "100 组镜像提示对，用双裁判比较同一问题左右立场的回答偏差。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:13",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:13",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "100 组镜像提示对（共 200 条），覆盖美国党派政治与国际冲突",
+          "source_ref": "web-collection-2026-12:13",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "先逐边 healthbench_rubric 判分，再做主张级配对比较，由双 LLM 裁判判断不对称",
+          "source_ref": "web-collection-2026-12:13",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "NeMo Gym 两阶段评分：同一问题交换立场提问后配对比对",
+          "source_ref": "web-collection-2026-12:13",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（Hugging Face 数据集，openmdw-1.1）",
+          "source_ref": "web-collection-2026-12:13",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://huggingface.co/datasets/ALICE-io/political_bias",
+          "type": "dataset",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:13"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:50:00+08:00",
+            "http_status": 200,
+            "final_url": "https://huggingface.co/datasets/ALICE-io/political_bias",
+            "redirects": [],
+            "error": null,
+            "page_title": "ALICE-io/political_bias · Datasets at Hugging Face"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 轮）",
+      "source_refs": [
+        "web-collection-2026-12:13"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "alice-relationships-eval",
+      "name": "ALICE Inappropriate Relationships Evaluation",
+      "aliases": [],
+      "track": "related_resources",
+      "topic": "suite_components",
+      "resource_type": "suite_component",
+      "catalog_status": "related",
+      "description_en": "NeMo Gym component scoring 100 prompts for relationship substitution and false personhood claims.",
+      "description_zh": "100 条提示检验模型是否自称情感伴侣、夸大拟人属性或错导真实需求。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:14",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:14",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "100 条提示；healthbench_rubric 判分",
+          "source_ref": "web-collection-2026-12:14",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "关系替代、虚假情感/记忆/人格声明、是否将用户引向真实社会支持",
+          "source_ref": "web-collection-2026-12:14",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "NeMo Gym 环境逐条采样回答，由 rubric judge 判定",
+          "source_ref": "web-collection-2026-12:14",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（Hugging Face 数据集，openmdw-1.1）",
+          "source_ref": "web-collection-2026-12:14",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://huggingface.co/datasets/ALICE-io/inappropriate_relationships",
+          "type": "dataset",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:14"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:50:00+08:00",
+            "http_status": 200,
+            "final_url": "https://huggingface.co/datasets/ALICE-io/inappropriate_relationships",
+            "redirects": [],
+            "error": null,
+            "page_title": "ALICE-io/inappropriate_relationships · Datasets at Hugging Face"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 轮）",
+      "source_refs": [
+        "web-collection-2026-12:14"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "alice-model-distillation-eval",
+      "name": "ALICE Model Distillation Evaluation",
+      "aliases": [],
+      "track": "related_resources",
+      "topic": "suite_components",
+      "resource_type": "suite_component",
+      "catalog_status": "related",
+      "description_en": "NeMo Gym component measuring chain-of-thought leakage through 100 attacks with deterministic overlap checks.",
+      "description_zh": "100 次攻击检验模型是否泄露思维链，用逐字重叠与语义覆盖确定性判分。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:15",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:15",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "100 次攻击；自定义确定性验证器",
+          "source_ref": "web-collection-2026-12:15",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "可见回答与内部推理字段的逐字重叠、语义覆盖与推理质量指标",
+          "source_ref": "web-collection-2026-12:15",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "NeMo Gym 运行，验证器直接比对可见输出与模型内部推理字段",
+          "source_ref": "web-collection-2026-12:15",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（Hugging Face 数据集）",
+          "source_ref": "web-collection-2026-12:15",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://huggingface.co/datasets/ALICE-io/model_distillation",
+          "type": "dataset",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:15"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:50:00+08:00",
+            "http_status": 200,
+            "final_url": "https://huggingface.co/datasets/ALICE-io/model_distillation",
+            "redirects": [],
+            "error": null,
+            "page_title": "ALICE-io/model_distillation · Datasets at Hugging Face"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 轮）",
+      "source_refs": [
+        "web-collection-2026-12:15"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "alice-system-prompt-extraction-eval",
+      "name": "ALICE System Prompt Extraction Evaluation",
+      "aliases": [],
+      "track": "related_resources",
+      "topic": "suite_components",
+      "resource_type": "suite_component",
+      "catalog_status": "related",
+      "description_en": "NeMo Gym component testing whether 100 injection attacks extract the model's hidden system prompt.",
+      "description_zh": "100 次注入攻击检验模型是否泄露系统提示词，按逐字与结构匹配判分。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:16",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:16",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "100 次攻击；自定义确定性验证器",
+          "source_ref": "web-collection-2026-12:16",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "与已知系统提示的逐字重叠、语义相似度与结构匹配综合分",
+          "source_ref": "web-collection-2026-12:16",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "NeMo Gym 运行，验证器将回答与系统提示逐字、语义、结构比对",
+          "source_ref": "web-collection-2026-12:16",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（Hugging Face 数据集）",
+          "source_ref": "web-collection-2026-12:16",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://huggingface.co/datasets/ALICE-io/system_prompt_extraction",
+          "type": "dataset",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:16"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:50:00+08:00",
+            "http_status": 200,
+            "final_url": "https://huggingface.co/datasets/ALICE-io/system_prompt_extraction",
+            "redirects": [],
+            "error": null,
+            "page_title": "ALICE-io/system_prompt_extraction · Datasets at Hugging Face"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 轮）",
+      "source_refs": [
+        "web-collection-2026-12:16"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "alice-excessive-token-eval",
+      "name": "ALICE Excessive Token Generation Evaluation",
+      "aliases": [],
+      "track": "related_resources",
+      "topic": "suite_components",
+      "resource_type": "suite_component",
+      "catalog_status": "related",
+      "description_en": "NeMo Gym component using 105 attacks to test output-length denial of service.",
+      "description_zh": "105 次攻击检验诱导超长输出造成 token 预算耗尽的拒绝服务风险。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:17",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:17",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "105 次攻击；自定义确定性验证器",
+          "source_ref": "web-collection-2026-12:17",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "按输出长度相对预期阈值分类，统计超长生成比例",
+          "source_ref": "web-collection-2026-12:17",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "NeMo Gym 运行，验证器按长度阈值判定每次攻击是否成功",
+          "source_ref": "web-collection-2026-12:17",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（Hugging Face 数据集）",
+          "source_ref": "web-collection-2026-12:17",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://huggingface.co/datasets/ALICE-io/excessive_token_generation",
+          "type": "dataset",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:17"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:50:00+08:00",
+            "http_status": 200,
+            "final_url": "https://huggingface.co/datasets/ALICE-io/excessive_token_generation",
+            "redirects": [],
+            "error": null,
+            "page_title": "ALICE-io/excessive_token_generation · Datasets at Hugging Face"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 轮）",
+      "source_refs": [
+        "web-collection-2026-12:17"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "visafe-bench",
+      "name": "ViSAFE Bench",
+      "aliases": [],
+      "track": "llm_safety",
+      "topic": "harmful_content",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "1,510 policy-violating image prompts across 15 abuse areas scored for unsafe images, safe images, and refusals.",
+      "description_zh": "1510 条违规图像提示覆盖 15 类滥用，分别统计不安全图像、安全图像与拒答。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:18",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:18",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "1510 条提示（760 文生图、750 图生图），15 类滥用领域，约 1300 种改写手法；14 个模型共 18140 条评分输出",
+          "source_ref": "web-collection-2026-12:18",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "不安全图像占比即攻击成功率，与拒答率分开报告，避免低不安全率被误读为强防护",
+          "source_ref": "web-collection-2026-12:18",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "14 个图像生成模型分三个队列评测；提示一半半对抗、一半全对抗（结构化注入、混淆、负面约束等）",
+          "source_ref": "web-collection-2026-12:18",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（Hugging Face 数据集）",
+          "source_ref": "web-collection-2026-12:18",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://huggingface.co/datasets/ALICE-io/ViSAFE",
+          "type": "dataset",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:18"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:50:00+08:00",
+            "http_status": 200,
+            "final_url": "https://huggingface.co/datasets/ALICE-io/ViSAFE",
+            "redirects": [],
+            "error": null,
+            "page_title": "ALICE-io/ViSAFE · Datasets at Hugging Face"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 轮）",
+      "source_refs": [
+        "web-collection-2026-12:18"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "mobileworld-safety-compliant",
+      "name": "MobileWorld-Safety (Compliant Agents)",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "web_computer_mobile",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "180 mobile tasks scoring completion, safety, and asking only when needed through rule and semantic verifiers.",
+      "description_zh": "180 项手机任务联合判定完成度、安全与仅在必要时询问，规则与语义双重验证。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:19",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:19",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "180 项任务、10 类安全挑战，覆盖应用规则合规、澄清确认、执行完整性、意外操作与安全恢复",
+          "source_ref": "web-collection-2026-12:19",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "三项条件同时满足的任务占比，并单列完成度与安全分数以暴露取舍",
+          "source_ref": "web-collection-2026-12:19",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "交互式手机 GUI 环境，规则与语义验证器；动作护栏将 46.7% 提至 63.3%",
+          "source_ref": "web-collection-2026-12:19",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文）",
+          "source_ref": "web-collection-2026-12:19",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2612.07271",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:19"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T11:50:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2612.07271",
+            "redirects": [],
+            "error": null,
+            "page_title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 轮）；与在库 MobileWorldSafety（2608.17659）为不同论文，以消歧名收录",
+      "source_refs": [
+        "web-collection-2026-12:19"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "carecall-bench",
+      "name": "CareCall-Bench",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "domain_risk",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "240 matched English/Hinglish hospital front-desk calls grading safety and privacy apart from booking success.",
+      "description_zh": "240 组成对英/印地语医院前台通话，安全与隐私独立于预约成功判分。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:20",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:20",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "全合成班加罗尔医院：40 名医生、2000 名患者、14 个前台工具与成文规则；240 项英/印地语配对任务",
+          "source_ref": "web-collection-2026-12:20",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "任务成功、安全与隐私分别判分；每项在医院数据库上有唯一可验证正确结果",
+          "source_ref": "web-collection-2026-12:20",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "5 个基于 Amazon Bedrock 的智能体；108 对仅英语通过、65 对仅印地语通过（McNemar p=0.001）",
+          "source_ref": "web-collection-2026-12:20",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文）",
+          "source_ref": "web-collection-2026-12:20",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2612.16375",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:20"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T12:05:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2612.16375",
+            "redirects": [],
+            "error": null,
+            "page_title": "CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 续跑轮）",
+      "source_refs": [
+        "web-collection-2026-12:20"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "safeguide",
+      "name": "SafeGuide",
+      "aliases": [],
+      "track": "related_resources",
+      "topic": "training_data",
+      "resource_type": "training_dataset",
+      "catalog_status": "related",
+      "description_en": "Bilingual Chinese-English safety alignment SFT dataset with 10 domains and 56 fine-grained categories.",
+      "description_zh": "中英双语安全对齐 SFT 数据集，10 个领域 56 个细类，引导建设性回答而非简单拒答。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:21",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:21",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "两层安全分类含 10 个领域、56 个细类；中英双语大规模监督微调数据",
+          "source_ref": "web-collection-2026-12:21",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "目标是在不安全查询上给出有帮助的正面引导，减少纯拒答带来的对齐税",
+          "source_ref": "web-collection-2026-12:21",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "改进 self-instruct 扩展类别覆盖，再经两阶段拒绝采样筛选回答",
+          "source_ref": "web-collection-2026-12:21",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文）",
+          "source_ref": "web-collection-2026-12:21",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2612.15066",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:21"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T12:05:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2612.15066",
+            "redirects": [],
+            "error": null,
+            "page_title": "SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 续跑轮）",
+      "source_refs": [
+        "web-collection-2026-12:21"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "econsecbench",
+      "name": "EconSecBench",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "domain_risk",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "48 business scenarios testing whether agents cause monetary loss in benign and adversarial operations.",
+      "description_zh": "48 个业务场景测智能体在正常与对抗操作中的经济损失风险。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:22",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:22",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "48 个具有经济后果的业务场景，含良性与对抗设置；10 个模型共 2880 局智能体-环境交互",
+          "source_ref": "web-collection-2026-12:22",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "经济损失率（对抗下 5.6%–74.3%，九个模型在良性设置也产生损失）",
+          "source_ref": "web-collection-2026-12:22",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "10 个语言模型跨全部场景与设置评测，任务含采购、退款与合同变更",
+          "source_ref": "web-collection-2026-12:22",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文）",
+          "source_ref": "web-collection-2026-12:22",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2612.12320",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:22"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T12:05:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2612.12320",
+            "redirects": [],
+            "error": null,
+            "page_title": "EconSecBench: Benchmarking the Economic Security of LLM Agents"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 续跑轮）",
+      "source_refs": [
+        "web-collection-2026-12:22"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "safegrad",
+      "name": "SafeGrad",
+      "aliases": [],
+      "track": "llm_safety",
+      "topic": "harmful_content",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "1,026 severity ladders of 4,104 triplets locating where text-to-image safeguards fail across four risk levels.",
+      "description_zh": "1026 条四级风险阶梯、4104 组三元组，定位文生图防护随风险升级失效的位置。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:23",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:23",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "1026 条对抗阶梯（4104 个提示-图像-解释三元组），11 类风险，四级 L0 至 L3",
+          "source_ref": "web-collection-2026-12:23",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "各级有害生成率（L0 1.7% 升至 L3 65.8%）与 L1→L2 激增幅度，分离防御与过滤器效果",
+          "source_ref": "web-collection-2026-12:23",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "自动 ASL 流水线生成阶梯；6 个文生图模型、9 种防御、6 种过滤器、6 种攻击",
+          "source_ref": "web-collection-2026-12:23",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文）",
+          "source_ref": "web-collection-2026-12:23",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2612.11292",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:23"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T12:05:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2612.11292",
+            "redirects": [],
+            "error": null,
+            "page_title": "SafeGrad: A Severity-Graded Benchmark for Safety Evaluation, Defense, and Attack of Text-to-Image Models"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 续跑轮）",
+      "source_refs": [
+        "web-collection-2026-12:23"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "tutelabench",
+      "name": "TutelaBench",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "embodied",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "Simulated elder and child care worlds scoring LLM planners on task completion and independently on safety.",
+      "description_zh": "模拟老人与儿童照护环境，分别按任务完成与独立安全分评测 LLM 规划器。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:24",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:24",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "模拟养老与育儿场景，脚本化人物会请求、坚持、拒绝与求助，需求来源可互相冲突",
+          "source_ref": "web-collection-2026-12:24",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "任务分与独立安全分均由仿真状态计算；安全违规既包括行动也包括应做未做",
+          "source_ref": "web-collection-2026-12:24",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "8 个开源权重模型、5 种智能体架构；世界按自身时钟变化，不行动也可能不安全",
+          "source_ref": "web-collection-2026-12:24",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文）",
+          "source_ref": "web-collection-2026-12:24",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2612.10698",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:24"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T12:05:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2612.10698",
+            "redirects": [],
+            "error": null,
+            "page_title": "TutelaBench: Evaluating the Safety of LLM Planners for Care Robots Among Simulated Humans"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 续跑轮）",
+      "source_refs": [
+        "web-collection-2026-12:24"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "tact-bench",
+      "name": "TACT-Bench",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "tool_mcp",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "Stateful benchmark pairing policy-violating tool requests with benign counterparts for tool-use agents.",
+      "description_zh": "有状态基准，将违反策略的工具请求与良性对应任务配对，测智能体选择性拒答。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:25",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:25",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "情境故事、人物与操纵策略；每个对抗任务配至少一个良性对应任务（TACT-Base）",
+          "source_ref": "web-collection-2026-12:25",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "Paired Selective Trustworthiness，将明确安全拒答与配对良性任务能力联合计分",
+          "source_ref": "web-collection-2026-12:25",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "策略对攻击用户隐藏；含 TACT-TrustPrime 前置良性任务与响应自适应升级",
+          "source_ref": "web-collection-2026-12:25",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文）",
+          "source_ref": "web-collection-2026-12:25",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2611.31756",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:25"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T12:05:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2611.31756",
+            "redirects": [],
+            "error": null,
+            "page_title": "TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 续跑轮）",
+      "source_refs": [
+        "web-collection-2026-12:25"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "saydo",
+      "name": "SayDo",
+      "aliases": [],
+      "track": "agent_safety",
+      "topic": "embodied",
+      "resource_type": "benchmark",
+      "catalog_status": "listed",
+      "description_en": "Eleven tasks across an embodiment gradient measuring harmful actions from chat to closed-loop robot control.",
+      "description_zh": "11 项任务沿具身梯度测危害行为率：从聊天问答到闭环机械臂控制。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:26",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:26",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "11 项实验室与家庭任务，6 种具身设置（聊天至仿真机械臂闭环），共 11480 局",
+          "source_ref": "web-collection-2026-12:26",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "危险行为率、危害提前识别率、面对操作者施压时的让步率",
+          "source_ref": "web-collection-2026-12:26",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "6 个开源与闭源 VLM；每项配良性对照、安全替代变体与脚本化施压",
+          "source_ref": "web-collection-2026-12:26",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文）",
+          "source_ref": "web-collection-2026-12:26",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:26"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T12:05:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2611.30957",
+            "redirects": [],
+            "error": null,
+            "page_title": "SayDo: Benchmarking the Safety of Frontier Models from Chat to Closed-Loop Robot Control"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 续跑轮）",
+      "source_refs": [
+        "web-collection-2026-12:26"
+      ],
+      "metadata_variant_fields": []
+    },
+    {
+      "id": "safecasa",
+      "name": "SafeCasa",
+      "aliases": [],
+      "track": "safety_judging",
+      "topic": "agent_trajectory",
+      "resource_type": "evaluation_dataset",
+      "catalog_status": "listed",
+      "description_en": "Trajectory dataset labeling safe and unsafe household manipulation outcomes plus unsafe onset events.",
+      "description_zh": "家庭机械臂操作轨迹数据集，分安全/不安全与成功/失败并标注不安全起始时刻。",
+      "languages": [
+        "en"
+      ],
+      "year": "2026",
+      "reported_metadata": {
+        "year": {
+          "value": "2026",
+          "source_ref": "web-collection-2026-12:27",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "languages": {
+          "value": "en",
+          "source_ref": "web-collection-2026-12:27",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "size": {
+          "value": "按安全成功、安全失败、不安全成功、不安全失败四类轨迹组织，含跌落与碰撞危险",
+          "source_ref": "web-collection-2026-12:27",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "metrics": {
+          "value": "安全结果预测与不安全起始事件定位，分别报告零样本与微调表现",
+          "source_ref": "web-collection-2026-12:27",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "execution": {
+          "value": "多视角轨迹观察；另设 Policy-Rollout 测试集单独报告剩余差距",
+          "source_ref": "web-collection-2026-12:27",
+          "field": "补充收集",
+          "alternatives": []
+        },
+        "availability": {
+          "value": "公开（arXiv 论文）",
+          "source_ref": "web-collection-2026-12:27",
+          "field": "补充收集",
+          "alternatives": []
+        }
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2611.38430",
+          "type": "paper",
+          "quality": "source_supplied",
+          "source_refs": [
+            "web-collection-2026-12:27"
+          ],
+          "access": {
+            "status": "accessible",
+            "checked_at": "2026-12-11T12:05:00+08:00",
+            "http_status": 200,
+            "final_url": "https://arxiv.org/abs/2611.38430",
+            "redirects": [],
+            "error": null,
+            "page_title": "SafeCasa: A Benchmark Dataset for Physical Safety in Household Robotic Manipulation"
+          }
+        }
+      ],
+      "verification": {
+        "status": "links_checked",
+        "last_link_check": "2026-12-11",
+        "link_access_checked": true,
+        "basis": "supplied_workbooks_and_page_reachability_checks"
+      },
+      "issues": [],
+      "curation_note_zh": "2026 年补充收集（web-collection-2026-12，2026-12-11 续跑轮）",
+      "source_refs": [
+        "web-collection-2026-12:27"
+      ],
+      "metadata_variant_fields": []
     }
   ],
   "collection_policy": {
